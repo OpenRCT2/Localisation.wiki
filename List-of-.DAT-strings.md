@@ -6752,6 +6752,11 @@ STR_SCNR    :Lucky Lake
 STR_PARK    :Lucky Lake
 STR_DTLS    :With unlimited funds but a challenging lake location, this park will be a challenge to expand and manage
 
+<Rainbow Summit>
+STR_SCNR    :Rainbow Summit
+STR_PARK    :Rainbow Summit
+STR_DTLS    :Built on a hillside, this park is forbidden from building anything tall. Can you expand the park and make it successful?
+
 <Six Flags Belgium>
 STR_SCNR    :Six Flags Belgium
 STR_PARK    :Six Flags Belgium
@@ -6912,11 +6917,6 @@ STR_DTLS    :You've been given the task of constructing a Jurassic era theme par
 STR_SCNR    :Prehistoric - Stone Age
 STR_PARK    :Rocky Rambles
 STR_DTLS    :To thwart the highway developers and preserve the mysterious ancient stone circles, you will need to construct a Stone Age theme park and turn a profit. However, attracting visitors may pose a challenge, as the terrain is a tad inhospitable.
-
-<Rainbow Summit>
-STR_SCNR    :Rainbow Summit
-STR_PARK    :Rainbow Summit
-STR_DTLS    :Built on a hillside, this park is forbidden from building anything tall. Can you expand the park and make it successful?
 
 <Roaring Twenties - Prison Island>
 STR_SCNR    :Roaring Twenties - Prison Island
