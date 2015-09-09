@@ -1,5 +1,4 @@
-**Caution: support for these strings is not yet added to the main branch. Don't start translating just yet!**
-```
+``
 ###############################################################################
 ## RCT2 Objects
 ###############################################################################
