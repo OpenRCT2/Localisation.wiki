@@ -15,6 +15,7 @@ Per mantenere coerente la traduzione, utilizzare la seguente terminologia.
 | Path / Footpath | Sentiero |
 | Toggle | Attiva |
 | Handyman | Tuttofare |
+| Staff | Personale |
 
 Nota: in RCT1 i "guest" si chiamavano "ospiti", ma in RCT2 è stato usato il termine "visitatore"; OpenRCT2 usa quest'ultima traduzione.
 
