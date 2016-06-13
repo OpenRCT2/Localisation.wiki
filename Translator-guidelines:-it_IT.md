@@ -31,5 +31,4 @@ Infine, i comandi di più parole sono spesso scritti in inglese con la maiuscola
 | Input the name of your Twitch channel | Inserire il nome del proprio canale Twitch |
 | Stops guests from vandalising your park when they're angry | Impedisce ai visitatori di vandalizzare il parco quando sono arrabbiati |
 | Please enter your name for the scenario chart | Digitare il nome per la classifica degli scenari |
-| Toggle Pause | Pausa |
 | Toggle windowed mode | Modalità finestra/schermo intero |
