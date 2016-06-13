@@ -1,0 +1,1 @@
+_This page contains translator guidelines that are specific for the Italian translation of OpenRCT2. Because of this, this page is written in Italian. General translator guidelines can be found [here](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines)._
