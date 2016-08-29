@@ -1,0 +1,4 @@
+_This page contains translator guidelines that are specific for the Dutch translation of OpenRCT2. Because of this, this page is written in Dutch. General translator guidelines can be found [here](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines)._
+
+* Commando's op knoppen en in opties zoals 'Cancel' kunnen op twee manieren vertaald worden: als infinitief (Annuleren) of als gebiedende wijs (Annuleer). In OpenRCT2 wordt gebruik gemaakt van de infinitief.
+* De vertaling is bedoeld voor Nederland én België. Probeer zo te formuleren dat het voor inwoners van beide landen begrijpelijk is.
