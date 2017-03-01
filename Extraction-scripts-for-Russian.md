@@ -1,3 +1,5 @@
+## Interface
+
 This script misses quite a few special codes.
 
 ```
@@ -419,6 +421,64 @@ class rct2string
 			}
 		}
 		return sb.ToString();
+	}
+}
+```
+
+## Objects
+
+```
+using System;
+using System.IO;
+using System.Text;
+using System.Collections.Generic;
+using System.Linq;
+using RCT2ObjectData;
+using RCT2ObjectData.DataObjects;
+
+class openrct2oostrings
+{
+	static void Main()
+	{
+		string path = @"/home/michael/RCT2RUSS";
+		string[] files = Directory.GetFiles(path);
+		var objects = files
+			.Select(x => RCT2ObjectData.DataObjects.ObjectData.FromFile(x))
+			.Where(x => x != null)
+			.ToArray();
+	
+		Func<RCT2ObjectData.DataObjects.ObjectData, int> getGame = obj => {
+			switch (obj.Source) {
+			case RCT2ObjectData.DataObjects.SourceTypes.RCT2: return 0;
+			case RCT2ObjectData.DataObjects.SourceTypes.WW: return 1;
+			case RCT2ObjectData.DataObjects.SourceTypes.TT: return 2;
+			default: return 3;
+			}
+		};
+	
+		objects = objects
+			.OrderBy(x => getGame(x))
+			.ThenBy(x => x.Type)
+			.ThenBy(x => x.Subtype)
+			.ToArray();
+
+		foreach (var obj in objects) {	
+			// GOG used the US English fields for the base game objects and UK English for the expansion objects
+			int offset = (getGame(obj) == 0) ? 1 : 0;
+			Console.WriteLine("[" + obj.ObjectHeader.FileName + "]");
+			switch (obj.Type) {
+			case ObjectTypes.Attraction:
+				Console.WriteLine("STR_NAME    :{0}", obj.StringTable.Entries[0].Languages[offset]);
+				Console.WriteLine("STR_DESC    :{0}", obj.StringTable.Entries[1].Languages[offset]);
+				if (obj.Subtype != ObjectSubtypes.Stall)
+					Console.WriteLine("STR_CPTY    :{0}", obj.StringTable.Entries[2].Languages[offset]);
+				break;
+			default:
+				Console.WriteLine("STR_NAME    :{0}", obj.StringTable.Entries[0].Languages[offset]);
+				break;
+			}
+			Console.WriteLine();
+		}
 	}
 }
 ```
