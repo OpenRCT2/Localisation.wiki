@@ -6649,6 +6649,21 @@ STR_NAME    :Dark Age Entrance
 STR_NAME    :Mythological Entrance
 
 ###############################################################################
+## Official custom content
+###############################################################################
+[BIGPANDA]
+STR_NAME    :Giant Panda
+
+[LITTERPA]
+STR_NAME    :Panda Litter Bin
+
+[PANDAGR]
+STR_NAME    :Bamboo Shoots
+
+[WTRPINK]
+STR_NAME    :Pink Water
+
+###############################################################################
 ## RCT2 Scenarios
 ###############################################################################
 <Alpine Adventures>
@@ -6941,4 +6956,12 @@ STR_DTLS    :A large annual music festival takes place on your land. Build a hip
 STR_SCNR    :Rock 'n' Roll - Rock 'n' Roll
 STR_PARK    :Rock 'n' Roll Revival
 STR_DTLS    :This aging theme park has seen better days. Help the owner give it a retro rock 'n' roll makeover and turn the place into a successful venue.
+
+###############################################################################
+## Official Custom Content Scenarios
+###############################################################################
+<Panda World>
+STR_SCNR    :Panda World
+STR_PARK    :Panda World
+STR_DTLS    :Add more rides and attract more people to this panda-themed park
 ```
