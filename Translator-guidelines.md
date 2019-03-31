@@ -5,4 +5,4 @@ This page contains translator guidelines that apply to every language. If you wa
 * [it-IT](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-it_IT)
 
 ## General guidelines
-* Be consistent. Many times there will be multiple ways of translating a certain piece of terminology. Using two different times for the same thing is confusing for your users.
+* Be consistent. Many times there will be multiple ways of translating a certain piece of terminology. Using two different translations for the same thing is confusing for your users.
