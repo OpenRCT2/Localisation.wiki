@@ -27,7 +27,7 @@ _This page contains translator guidelines that are specific for the French trans
 - **Espaces** : utiliser une espace fine insécable ` ` devant les signes de ponctuation doubles, sauf devant le deux-points qui nécessite une espace insécable ` `. Exemples : _Trop d’entrées de parc !_, _Popularité : Inconnue_.
 - **Apostrophes** : utiliser une apostrophe typographique `’`.
 - **Points de suspension** : utiliser les points de suspension `…` et non trois points.
-- **Tirets** : utiliser le tiret quadratin `—` pour des incises. Exemple : ``
+- **Tirets** : utiliser le tiret quadratin `—` pour des incises. Exemple : _Trop de modèles de circuit pour ce type — certains ne seront pas listés._
 
 ## Style
 
