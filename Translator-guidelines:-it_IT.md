@@ -6,18 +6,36 @@ Per mantenere coerente la traduzione, utilizzare la seguente terminologia.
 
 | English  | Italiano |
 | ------------- | ------------- |
-| Guest | Visitatore  |
-| Ride | Attrazione |
-| Track | Percorso |
-| Circuit | Circuito |
-| Train | Treno |
 | Car | Carrello |
-| Path / Footpath | Sentiero |
-| Toggle | Attiva |
+| Chain lift | Catena di traino |
+| Circuit | Circuito |
+| Footpath / Path | Sentiero |
+| Guest | Visitatore  |
 | Handyman | Tuttofare |
+| Landscape | Paesaggio |
+| Ride | Attrazione |
+| Scenery | Arredo |
 | Staff | Personale |
+| Station | Stazione |
+| Tile | Cella |
+| Tile Inspector | Analizzatore celle |
+| Toggle | Attiva/disattiva |
+| Track | Percorso |
+| Train | Treno |
 
-Nota: in RCT1 i "guest" si chiamavano "ospiti", ma in RCT2 è stato usato il termine "visitatore"; OpenRCT2 usa quest'ultima traduzione.
+### Note sulla scelta dei termini
+
+In RCT1 i _guest_ si chiamavano "ospiti", ma in RCT2 è stato usato il termine "visitatore"; OpenRCT2 usa quest'ultima traduzione.
+
+La traduzione originale usava la parola "scenario" sia per tradurre _scenario_ (nel senso di mappa) che _scenery_ (nel senso di arredi/ornamenti). Quest'ultima traduzione non è corretta, pertanto si è optato di tradurre "scenery" con "arredo" (nel senso di [arredo urbano](https://it.wikipedia.org/wiki/Arredo_urbano)).
+
+## Punteggiatura
+
+- **Apostrofi**: utilizzare gli apostrofi tipografici `’`.
+- **Lineette**: utilizzare la lineetta emme `—` per gli incisi.
+- **Puntini di sospensione**: utilizzare i puntini di sospensione `…` e non tre punti fermi.
+- **Spazi**: utilizzare uno spazio dopo ogni segno di punteggiatura seguito da altre parole. Esempio: `Popolarità: Sconosciuta`.
+- **Virgolette**: utilizzare le virgolette tipografiche `“` e `”`, senza spazi. Ad esempio: `“Mi sento male”`.
 
 ## Stile della traduzione
 
