@@ -6,6 +6,7 @@ Per mantenere coerente la traduzione, utilizzare la seguente terminologia.
 
 | English  | Italiano |
 | ------------- | ------------- |
+| Banner | Cartello |
 | Car | Carrello |
 | Chain lift | Catena di traino |
 | Circuit | Circuito |
@@ -15,6 +16,7 @@ Per mantenere coerente la traduzione, utilizzare la seguente terminologia.
 | Landscape | Paesaggio |
 | Ride | Attrazione |
 | Scenery | Arredo |
+| Sign | Insegna |
 | Staff | Personale |
 | Station | Stazione |
 | Tile | Cella |
