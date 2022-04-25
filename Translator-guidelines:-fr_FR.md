@@ -5,7 +5,7 @@ _This page contains translator guidelines that are specific for the French trans
 | Anglais        | Français           |
 |----------------|--------------------|
 | Car            | Voiture            |
-| Chain lif      | Remontée à chaîne  |
+| Chain lift     | Remontée à chaîne  |
 | Circuit        | Circuit            |
 | Guest          | Visiteur           |
 | Landscape      | Paysage            |
