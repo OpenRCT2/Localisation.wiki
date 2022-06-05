@@ -9,6 +9,7 @@ _This page contains translator guidelines that are specific for the French trans
 | Circuit        | Circuit            |
 | Guest          | Visiteur           |
 | Landscape      | Paysage            |
+| Map            | Carte              |
 | Path           | Allée              |
 | Platform       | Quai               |
 | Queue line     | File d’attente     |
