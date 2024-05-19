@@ -1,6 +1,7 @@
 This page contains translator guidelines that apply to every language. If you want to view or edit guidelines for a specific language, look up its page in the list below or create it if it does not exist yet.
 
 * [ar-EG](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-ar_EG)
+* [fi-FI](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-fi_FI)
 * [fr-FR](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-fr_FR)
 * [ko-KR](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-ko_KR)
 * [nl-NL](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-nl_NL)
