@@ -43,8 +43,9 @@ _This page contains translator guidelines that are specific for the Finnish tran
 | Alkuperäinen     | Suomenkielinen     |
 |------------------|--------------------|
 | bank             | kallistus          |
-| barrel roll      | tynnyrikierre      |
+| barrel roll      | vaakakierre        |
 | block brake      | lohkojarrut        |
+| booster          | tehostin           |
 | chain lift       | nostomäki          |
 | corkscrew        | korkkiruuvi        |
 | curve            | kaarre             |
