@@ -7,6 +7,7 @@ _This page contains translator guidelines that are specific for the Finnish tran
 | asset pack     | resurssipaketti    |
 | attraction     | kohde              |
 | car            | vaunu _(jos tarkoitetaan junan osaa)_ <br> ajoneuvo _(jos tarkoitetaan autoa)_ |
+| dodgems        | törmäilyautot _(ei törmäysautot)_ |
 | element        | elementti          |
 | excitement     | huvitus            |
 | footpath       | polku              |
