@@ -43,6 +43,7 @@ _This page contains translator guidelines that are specific for the Finnish tran
 
 | Alkuperäinen     | Suomenkielinen     |
 |------------------|--------------------|
+| airtime          | airtime            |
 | bank             | kallistus          |
 | barrel roll      | vaakakierre        |
 | block brake      | lohkojarrut        |
