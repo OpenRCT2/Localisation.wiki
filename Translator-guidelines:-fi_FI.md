@@ -10,6 +10,7 @@ _This page contains translator guidelines that are specific for the Finnish tran
 | dodgems        | törmäilyautot _(ei törmäysautot)_ |
 | element        | elementti          |
 | excitement     | huvitus            |
+| fence          | aita               |
 | footpath       | polku              |
 | gentle ride    | lempeä laite       |
 | graph          | kuvaaja            |
