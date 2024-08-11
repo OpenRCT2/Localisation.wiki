@@ -36,6 +36,7 @@ _This page contains translator guidelines that are specific for the Finnish tran
 | scenery        | maisemointi        |
 | screenshot     | ruudunkaappaus     |
 | staff          | henkilöstö         |
+| tile           | ruutu              |
 | track design   | ratamalli          |
 | transport ride | kulkuväline        |
 | uniform        | virka-asu          |
