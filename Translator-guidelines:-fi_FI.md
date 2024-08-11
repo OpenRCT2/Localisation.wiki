@@ -25,6 +25,7 @@ _This page contains translator guidelines that are specific for the Finnish tran
 | objective      | tavoite            |
 | park           | puisto             |
 | path           | polku              |
+| plugin         | laajennus          |
 | queue          | jono _(jos tarkoitetaan ihmisiä)_ |
 | queue path     | jonotusalue        |
 | railings       | kaiteet            |
