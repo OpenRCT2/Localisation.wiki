@@ -6,6 +6,8 @@ This page contains translator guidelines that apply to every language. If you wa
 * [ko-KR](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-ko_KR)
 * [nl-NL](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-nl_NL)
 * [it-IT](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-it_IT)
+* [cs-CZ](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-cs_CZ)
+
 
 ## General guidelines
 * Be consistent. Many times there will be multiple ways of translating a certain piece of terminology. Using two different translations for the same thing is confusing for your users.
