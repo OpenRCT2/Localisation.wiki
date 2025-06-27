@@ -1,19 +1,17 @@
-_This page contains translator guidelines that are specific for the Czech translation of OpenRCT2. Because of this, this page is written in Czech and brief summary is given in English. General translator guidelines can be found [here](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines)._
+_This page contains translator guidelines that are specific for the Czech translation of OpenRCT2. Because of this, this page is written in Czech and a brief summary is given in English. General translator guidelines can be found [here](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines)._
 
-### Jazyk a styl:
+### Jazyk a styl
 
 Překlad OpenRCT2 využívá výhradně spisovnou češtinu, viz. [Slovník spisovného jazyka českého
 ](https://ssjc.ujc.cas.cz/) a [Internetová jazyková příručka](https://prirucka.ujc.cas.cz/).
 
 Příkazy (především texty tlačítek) se překládají do češtiny infinitivem (neurčitkem) - ne rozkazovacím způsobem.
 
-``STR_3107    :Close``
-``STR_3109    :Open``
-``STR_3115    :Save track design``
+|STR_3107    :Close             |STR_3107    :Zavřít |
+|STR_3109    :Open              |STR_3109    :Otevřít|
+|STR_3115    :Save track design |STR_3115    :Uložit návrh trati|
 
-``STR_3107    :Zavřít ``
-``STR_3109    :Otevřít``
-``STR_3115    :Uložit návrh trati``
+
 
 ŠPATNĚ / WRONG: Zavři, Testuj, Otevři, Ulož návrh trati
 
