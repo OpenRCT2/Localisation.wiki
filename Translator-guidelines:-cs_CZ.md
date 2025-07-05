@@ -7,9 +7,13 @@ Překlad OpenRCT2 využívá výhradně spisovnou češtinu, viz. [Slovník spis
 
 Příkazy (především texty tlačítek) se překládají do češtiny infinitivem (neurčitkem) - ne rozkazovacím způsobem.
 
-|STR_3107    :Close             |STR_3107    :Zavřít |
-|STR_3109    :Open              |STR_3109    :Otevřít|
-|STR_3115    :Save track design |STR_3115    :Uložit návrh trati|
+_Příklad:_
+
+| **en-GB**         | **cs-CZ**           |
+|-------------------|---------------------|
+| Close             | Zavřít              |
+| Open              | Otevřít             |
+| Save track design | Uložit návrh trati  |
 
 
 
@@ -19,15 +23,14 @@ Příkazy (především texty tlačítek) se překládají do češtiny infiniti
 
 Hra hráči vyká (tykání ne!) - zájmena vám, vaše se píší bez velkého "V"
 
-_Poznámka: V některých programech a hrách je upřednostněno tykání, v případě OpenRCT2 bylo původními překladateli zvoleno vykání._
+_Poznámka: V některých programech a hrách je upřednostněno tykání, v případě OpenRCT2 bylo (původními překladateli) zvoleno vykání._
 
-`|STR_2791    :Enter name|`
-`|STR_2806    :{RED}Guests are complaining about the disgusting state of the paths in your park{NEWLINE}Check where your handymen are and consider organising them better|`
-`|STR_2365    :The bank refuses to increase your loan!|`
+_Příklad:_
 
-`STR_2791    :Zadejte jméno
-STR_2806    :{RED}Návštěvníci si stěžují na odporné cesty v parku{NEWLINE}Zkontrolujte, kde jsou vaši údržbáři a zkuste je lépe organizovat
-STR_2365    :Banka vám odmítá dát větší půjčku!`
+| **en-GB**                               | **cs-CZ**                          |
+|-----------------------------------------|------------------------------------|
+| Enter name                              | Zadejte jméno                      |
+| The bank refuses to increase your loan! | Banka vám odmítá dát větší půjčku! |
 
 
 ŠPATNĚ / WRONG : Zadej jméno, (...)Zkontroluj, kde jsou tví údžbáři a zkus..., Banka ti odmítá dát...
