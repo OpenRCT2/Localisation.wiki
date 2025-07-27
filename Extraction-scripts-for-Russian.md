@@ -1,3 +1,5 @@
+_This article shows obsolete workflow and is preserved as piece of historical evidence._
+
 ## Interface
 
 This script misses quite a few special codes.
