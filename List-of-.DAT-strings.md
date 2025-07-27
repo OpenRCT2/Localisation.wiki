@@ -1,3 +1,5 @@
+_This article shows obsolete data structure and is preserved only as a historical reference._
+
 ```
 ###############################################################################
 ## RCT2 Objects
