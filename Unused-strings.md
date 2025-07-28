@@ -44,7 +44,7 @@ STR_5932    :Corrupt element details
 ```
 
 
-## Checking for yourself
+# Checking for yourself
 
 Running simple python script does the trick:
 
@@ -124,4 +124,4 @@ for id_, text in unused.items():
 
 ```
 
-Runs well in Python 3.13.3 (main, Jun 16 2025, 18:15:32) [GCC 14.2.0] on linux. 
+Runs well in `Python 3.13.3 (main, Jun 16 2025, 18:15:32) [GCC 14.2.0] on linux`. 
