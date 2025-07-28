@@ -15,19 +15,19 @@ STR_1332    :{VELOCITY}
 STR_1349    :{WINDOW_COLOUR_2}Max. positive vertical Gs: {OUTLINE}{RED}{COMMA2DP32}g
 STR_1845    :{MONTHYEAR}
 STR_1958    :{COMMA16}
-# STR_5919 has copy(s) that shows in the game at STR_5919
+# STR_1958 has copy(s) that shows in the game at STR_5919 
 STR_1959    :Can’t change number of circuits…
 STR_2251    :Can only be built on paths!
 STR_2305    :Track design files
 STR_2306    :Save track design
-# STR_3115 has copy(s) that shows in the game at STR_3115
+# STR_2306 has copy(s) that shows in the game at STR_3115 
 STR_2763    :???
 STR_2849    :New scenario installed successfully
 STR_2850    :New track design installed successfully
 STR_2851    :Scenario already installed
 STR_2852    :Track design already installed
 STR_3054    :Loading…
-# STR_6631 has copy(s) that shows in the game at STR_6631
+# STR_3054 has copy(s) that shows in the game at STR_6631 
 STR_3163    :Installing new data: 
 STR_3283    :Select rides to be preserved
 STR_3321    :New objects installed successfully
@@ -38,7 +38,7 @@ STR_5155    :Allow testing of unfinished tracks
 STR_5156    :Allows testing of most ride types even when the track is unfinished, does not apply to block sectioned modes
 STR_5607    :Forcefully remove selected map element.
 STR_5713    :Kick Player
-# STR_5713 has copy(s) that shows in the game at STR_5713
+# STR_5713 has copy(s) that shows in the game at STR_5659 
 STR_5932    :Corrupt element details
 
 ```
@@ -117,10 +117,10 @@ for id_, text in unused.items():
     else:
         print(("STR_%i    :%s")%(id_, ids_to_texts[id_]))
         dupla_id_readable_list = ""
-        for id_ in duplas[text][1:]:
-            dupla_id_readable_list += "STR_%i"%id_
+        for idx in list(duplas[text]):
+            if idx != id_:
+                dupla_id_readable_list += "STR_%i "%idx
         print("# STR_"+str(id_)+" has copy(s) that shows in the game at "+dupla_id_readable_list)
-
 
 ```
 
