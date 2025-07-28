@@ -2,9 +2,7 @@ _This article was written 28th of July 2025 and contains information valid at gi
 
 # List of strings not used by the source code
 
-These strings with their respective `STR_` number **are not currently loaded by the game from localisation files**.
-
-Some of them are duplicate strings, meaning they are defined twice in the file, which can lead to uttermost confusion while translating/improving localisation. Also some of them are very close to other strings currently in use. Hence a list was compiled to ease situation for translators who might be looking to translate or improve respective localisations.
+These strings with their respective `STR_` number are not currently loaded by the game from localisation files.
 
 **Changing these in strings with numbers written below** in existing translation or translating them into new localisation **will have no visible effect** for the players.
 
