@@ -1,6 +1,6 @@
 _This article was written 28th of July 2025 and contains information valid at given time._
 
-# List of unused strings
+# List of strings not used by the source code
 
 These strings with their respective `STR_` number **are not currently loaded by the game from localisation files**.
 
