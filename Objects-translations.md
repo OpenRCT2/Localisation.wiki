@@ -5,8 +5,11 @@
 As noted in this [wiki's Overview](https://github.com/OpenRCT2/Localisation/wiki/Overview-of-OpenRCT2-repositories-on-GitHub) In objects JSON files, original strings are denoted by `reference-` prefix, translation goes into non-prefixed fields. For example, `"reference-description": "Original text"`, `"description": "Translated text"`
 Since structure of files with translations presented in OpenRCT2/Localisation repository is not directly compatible with copy of the game one would run to test and check translations, it is possible to use [Workflow for JSON dump files](https://github.com/OpenRCT2/objects/wiki/Workflow-for-JSON-dump-files) as described in objects repo wiki. 
 
+# Pushing translations into Localisation
 
-# Pushing changes
+Translator can create Pull Request the same way as if creating Pull Request for `.txt` file, either using web browser or command line tools.
+
+# Pushing changes from Localisation further
 
 ## Differences in merging 
 
