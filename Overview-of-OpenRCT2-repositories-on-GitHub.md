@@ -16,7 +16,7 @@ The [objects](https://github.com/OpenRCT2/Localisation/tree/master/objects) are 
 Original strings are denoted by reference- prefix, translation goes into non-prefixed fields. For example, `"reference-description": "Original text", "description": "Translated text"` .
 
 # Objects
-Not to be confused with objects folder in Localisation repository, as discussed above. There is no need for translator to touch this repository.
+Not to be confused with objects folder in Localisation repository, as discussed above. There is no need for translator to touch this repository, unless one wants to propagate huge number of changes into development version of the game - process is detailed in [Localisation/wiki/Objects-translations](https://github.com/OpenRCT2/Localisation/wiki/Objects-translations)
 
 # OpenMusic
 In [OpenMusic](https://github.com/OpenRCT2/OpenMusic) reside about a dozen strings, spread thoroughly into .json files, some of them being in sub-folders. These apply to OpenMusic styles, which are used in game as music played by rides, alongside with legacy RCT2 music tracks. In terms of structure, there are separate .json files containing mostly one string to be translated. This is done simply by adding another key-value pair below those already present. Original string is denoted by "en-GB" key. 
