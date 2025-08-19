@@ -10,7 +10,7 @@ First of all, a user needs to have been created a GitHub account and logged in.
 
 A repository ([↗️ Wikipedia](https://en.wikipedia.org/wiki/Repository_(version_control))), in this case [**OpenRCT2/Localisation**](https://github.com/OpenRCT2/Localisation) needs to forked first. Forking refers to creating a copy of repository under individual user (translator's) account, where modifications can be done freely without affecting the repository it has been forked from.
 
-<img width="1123" height="571" alt="Snímek obrazovky z 2025-08-18 18-16-19" src="https://github.com/user-attachments/assets/66850984-6422-4a07-8411-e18c1d3b650e" />
+<img width="842" height="428" alt="zmenšit" src="https://github.com/user-attachments/assets/b7df1694-9bd5-47ff-a928-4379d57b4e45" />
 
 Once the repository is forked, an translator can verify it's presence in the fork by looking in top left corner of the page, which now displays own user name / Localisation, and below displays "Forked from OpenRCT2/Localisation"
 
@@ -32,13 +32,14 @@ Once on branches page, selecting "New branch" will bring up pop-up window prompt
 <img width="1145" height="304" alt="Snímek obrazovky z 2025-08-18 18-18-52" src="https://github.com/user-attachments/assets/13392b6d-01f1-460d-a8ba-40d798b20e82" />
 
 When the branch is created, translator can simply navigate to a localisation file and choose pencil icon to edit given file:
-<img width="1183" height="280" alt="Snímek obrazovky z 2025-08-18 18-21-23" src="https://github.com/user-attachments/assets/c3e84c3d-3698-481f-99bd-6494e4e93415" />
+<img width="887" height="210" alt="zmenšit2" src="https://github.com/user-attachments/assets/d369b6f7-dce8-4fbe-88a4-7428b6fd4b44" />
 
 ## Committing
 
 Saving changes in context of concurrent version systems is called _**committing**_. It is wise to enter commit title in style used in Localisation repository - using combined language code and description, e.g. `de-DE: Apply #1234` or `cs-CZ: Fix a typo`, as this will later be used for Pull Request title, in usual case when there is only one commit per Pull Request.
 
-<img width="1183" height="280" alt="Snímek obrazovky z 2025-08-18 18-22-39" src="https://github.com/user-attachments/assets/6811942a-3f41-4516-948e-c1f32189fcaf" />
+<img width="887" height="210" alt="zmenšit3" src="https://github.com/user-attachments/assets/e31bf6df-3a0e-4aa7-8e80-37462cc7b865" />
+
 
 ## Pull Request
 
