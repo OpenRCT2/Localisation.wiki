@@ -35,7 +35,12 @@ Watch out for these
 
 **[🔗 Language support](https://github.com/OpenRCT2/OpenRCT2/wiki/Language-support)<br/>**
 History of supported languages in the original games and development of support of translations in OpenRCT2
-_______
+
+<br/>
+<img width="850" height="15" alt="openrct2-extra-latin-glyphs-separator" src="https://github.com/user-attachments/assets/6d344edc-5822-4d77-ae06-8f109432f0cc" />
+<br/>
+<br/>
+
 **Tip of the year:**
 
 You can filter open [**Issues**](https://github.com/OpenRCT2/Localisation/issues) for a language by typing [`is:issue state:open NOT "- [x] uk-UA"`](https://github.com/OpenRCT2/Localisation/issues?q=is%3Aissue%20state%3Aopen%20NOT%20%22-%20%5Bx%5D%20uk-UA%22) into Issues search bar. Substitute language in example with code for your language.
