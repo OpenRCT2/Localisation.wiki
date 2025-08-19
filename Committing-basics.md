@@ -29,7 +29,8 @@ To creating a branch in web-browser, once navigated to user's fork as described 
 <img width="812" height="399" alt="Snímek obrazovky z 2025-08-18 18-18-28" src="https://github.com/user-attachments/assets/7b680653-1790-408b-85d2-e622e0bc4f0e" />
 
 Once on branches page, selecting "New branch" will bring up pop-up window prompting to enter branch name. It is wise to use meaningful names of branches, in order not to get confuse one with each other.
-<img width="1145" height="304" alt="Snímek obrazovky z 2025-08-18 18-18-52" src="https://github.com/user-attachments/assets/13392b6d-01f1-460d-a8ba-40d798b20e82" />
+
+<img width="859" height="228" alt="479629133-13392b6d-01f1-460d-a8ba-40d798b20e82" src="https://github.com/user-attachments/assets/506f17ee-9d70-40a6-96af-b7db088f64b7" />
 
 When the branch is created, translator can simply navigate to a localisation file and choose pencil icon to edit given file:
 <img width="887" height="210" alt="zmenšit2" src="https://github.com/user-attachments/assets/d369b6f7-dce8-4fbe-88a4-7428b6fd4b44" />
