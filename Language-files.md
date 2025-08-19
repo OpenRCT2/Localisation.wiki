@@ -21,7 +21,7 @@ Extraction:<br/>
 `$ ./OpenRCT2.AppImage --appimage-extract`
 
 which will create new sub-directory `squashfs-root` in which we can find `usr/share/openrct2/language`<br/>
-it is of course possible to simply open preferred GUI file browser over that directory, eg:<br>
+It is of course possible to simply open preferred GUI file browser over that directory, eg:<br>
 `$ nautilus squashfs-root/usr/share/openrct2/language/ `
 
 ## Format
@@ -48,10 +48,20 @@ STR_1414    :{BLACK}{DURATION}
 The strings are prefixed with STR__nnnn_    : where _nnnn_ denotes number of string. The part to translate is after the colon `:`. The part on left side of : colon is exactly 8 characters long and it's length needs to remain the same. On the right side, there is a text, in technical terminology called a _string_
 
 ### `{ }` formatters 
-Parts in curly brackets `{}` denote formatting or expansion of variables. They are used in places where it is necessary to change a text format, eg. color or break a line, or in second case substitute expressions with something meaningful on the run, such as number stating current amount of guest cash. Translation is not supposed to change anything inside `{}` however localisation can place them anywhere in the sentence where its appropriate.
+Parts in curly brackets `{}` denote formatting or expansion of variables. They are used in places where it is necessary to change a text format, eg. colour or break a line, or in second case substitute expressions with something meaningful on the run, such as number stating current amount of guest cash. Translation is not supposed to change anything inside `{}` however localisation can place them anywhere in the sentence where its appropriate.
 
 ### `{NEWLINE}`
 As it's text suggests, `{NEWLINE}` formater forces line break - in other words, a new line.
 
 ### Technical strings
 Some strings are made only of `{}` expressions, most likely there is no need to translate those. Once changes to translation are submitted via PR to Localisation repository, an automated action is performed to check these technical strings. List of strings that are not supposed to be translated can be found inside [translation_check.py](https://github.com/OpenRCT2/Localisation/blob/master/.github/workflows/translation_check.py#L19) , while there exist a [list of exceptions](https://github.com/OpenRCT2/Localisation/blob/master/.github/workflows/suppress_warning.py) , since a few localisations (mostly using something other than latin letters for writing) need to alter these.
+
+## Usage of strings
+
+### Basic
+
+The strings are used everywhere where game displays a text - theoretically, there should be no untranslatable texts. It is important to bear in mind that some strings can be reused, meaning the game utilises them in more than one place. This wiki offers an [[What goes where]] exhaustive list that can be used to get idea.
+
+### Advanced
+
+It is possible to search thru source code to determine usage of given string. Transformation of string numbers into `c` constants are defined in `enum` in `.h` (header) files [`StringIds.h`](https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/openrct2/localisation/StringIds.h), [`UiStringIds.h`](https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/openrct2-ui/UiStringIds.h) and [`RideStringIds.h`](https://github.com/OpenRCT2/OpenRCT2/blob/develop/src/openrct2/ride/RideStringIds.h) in source code. Some of the string numbers are not directly assigned, but rather computed via addition, thus plain text searching these for number of might be insufficient.
