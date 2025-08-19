@@ -5,6 +5,27 @@
 As noted in this [wiki's Overview](https://github.com/OpenRCT2/Localisation/wiki/Overview-of-OpenRCT2-repositories-on-GitHub) In objects JSON files, original strings are denoted by `reference-` prefix, translation goes into non-prefixed fields. For example, `"reference-description": "Original text"`, `"description": "Translated text"`
 Since structure of files with translations presented in OpenRCT2/Localisation repository is not directly compatible with copy of the game one would run to test and check translations, it is possible to use [Workflow for JSON dump files](https://github.com/OpenRCT2/objects/wiki/Workflow-for-JSON-dump-files) as described in objects repo wiki. 
 
+## Objects and their names
+
+Every translatable object in .json object language file is denoted by it's name. It is possible to display a list of almost all objects available in game, while having "Cheats" icon enabled in settings:
+
+<img width="322" height="170" alt="Snímek obrazovky z 2025-08-19 16-46-24" src="https://github.com/user-attachments/assets/c616f411-9b41-44fe-b499-e84b8760c5ee" />
+
+This opens objects selection, where all currently available objects can be browsed. Note that for purposes of translation, it is wise to displaying custom object in upper right corner.
+
+<img width="773" height="418" alt="Snímek obrazovky z 2025-08-19 16-51-56" src="https://github.com/user-attachments/assets/6e3e9592-b161-4022-90af-bd02da959a13" />
+
+In lower right corner can be observed object name, such as `rct2.footpath_surface.queue_blue.parkobj` in the example. Dropping the `.parkobj` suffix reveals name of the object which can be sought in the localisation `.json` file.
+
+Following example shows exempt from objects localisation file:
+
+<img width="353" height="83" alt="Snímek obrazovky z 2025-08-19 17-11-58" src="https://github.com/user-attachments/assets/e1351cf2-6da3-4502-9eae-ca1161954d0a" />
+
+Being brought to life in `pt-BR` localisation:
+
+<img width="773" height="418" alt="Snímek obrazovky z 2025-08-19 16-57-03" src="https://github.com/user-attachments/assets/d6543aea-0e74-4173-92b7-5c4766575663" />
+
+
 # Pushing translations into Localisation
 
 Translator can create Pull Request the same way as if creating Pull Request for `.txt` file, either using web browser or command line tools.
