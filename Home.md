@@ -1,7 +1,40 @@
-Welcome to the Localisation wiki!
 
 
+## Welcome to the Localisation wiki!
+<img align="right" width="310" height="553" alt="openrct2_lang_selection" src="https://github.com/user-attachments/assets/40864ed6-6573-4692-9016-61101ad8773e" />
+Localisation wiki offers a range of topics aimed at translating OpenRCT2:
 
+### Welcoming topics
+
+**[[Translator guidelines]]<br/>**
+Rules to go by
+
+**[[Committing basics]]<br/>**
+Welcome level info on how-to submit translations using only a web browser
+
+**[[Overview of OpenRCT2 repositories on GitHub]]<br/>**
+From translator's point of view
+
+### Basic informations
+
+**[[Language files]]<br/>**
+Reading about format of `.txt` language files and `{ }` formaters 
+
+**[[Objects translations]]<br/>**
+Phrases for all kind of walls, paths and ride vehicles descriptions are translated here
+
+### Something extra
+
+**[[What goes where]]<br/>**
+An exhaustive list showing where all the strings go
+
+**[[Unused strings]]<br/>**
+Watch out for these
+
+### Reading on other OpenRCT2 wikis
+
+**[🔗 Language support](https://github.com/OpenRCT2/OpenRCT2/wiki/Language-support)<br/>**
+History of supported languages in the original games and development of support of translations in OpenRCT2
 _______
 **Tip of the year:**
 
