@@ -43,8 +43,15 @@ STR_1412    :{WINDOW_COLOUR_3}Data logging not available for this type of ride
 STR_1413    :{WINDOW_COLOUR_3}Data logging will start when next {STRINGID} leaves {STRINGID}
 STR_1414    :{BLACK}{DURATION}
 ```
-The strings are prefixed with STR_nnnn    : where nnnn denotes number of string. The part to translate is after the colon `:`. 
 
-Parts in curly brackets `{}` denote expansion of variables, in other words the game will substitute them with something meaningful on the run. Translation is not supposed to change anything inside `{}` however localisation can place them anywhere in the sentence where its appropriate.
+### General
+The strings are prefixed with STR__nnnn_    : where _nnnn_ denotes number of string. The part to translate is after the colon `:`. The part on left side of : colon is exactly 8 characters long and it's length needs to remain the same. On the right side, there is a text, in technical terminology called a _string_
 
+### `{ }` formatters 
+Parts in curly brackets `{}` denote formatting or expansion of variables. They are used in places where it is necessary to change a text format, eg. color or break a line, or in second case substitute expressions with something meaningful on the run, such as number stating current amount of guest cash. Translation is not supposed to change anything inside `{}` however localisation can place them anywhere in the sentence where its appropriate.
+
+### `{NEWLINE}`
+As it's text suggests, `{NEWLINE}` formater forces line break - in other words, a new line.
+
+### Technical strings
 Some strings are made only of `{}` expressions, most likely there is no need to translate those. Once changes to translation are submitted via PR to Localisation repository, an automated action is performed to check these technical strings. List of strings that are not supposed to be translated can be found inside [translation_check.py](https://github.com/OpenRCT2/Localisation/blob/master/.github/workflows/translation_check.py#L19) , while there exist a [list of exceptions](https://github.com/OpenRCT2/Localisation/blob/master/.github/workflows/suppress_warning.py) , since a few localisations (mostly using something other than latin letters for writing) need to alter these.
