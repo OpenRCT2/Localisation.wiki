@@ -46,7 +46,7 @@ When the branch is created, translator can simply navigate to a localisation fil
 
 ## Committing
 
-Saving changes in context of concurrent version systems is called _**committing**_. It is wise to enter commit title in style used in Localisation repository - using combined language code and description, e.g. `de-DE: Apply #1234` or `cs-CZ: Fix a typo`, as this will later be used for Pull Request title, in usual case when there is only one commit per Pull Request.
+Saving changes in context of concurrent version systems is called _**committing**_. It is wise to enter commit title in style used in Localisation repository - discussed in detail in [[Localisation commit messages]] - using combined language code and description, e.g. `de-DE: Apply #1234` or `cs-CZ: Fix a typo`, as this will later be used for Pull Request title, in usual case when there is only one commit per Pull Request.
 
 <p align="center">
 <img width="887" height="210" alt="zmenšit3" src="https://github.com/user-attachments/assets/e31bf6df-3a0e-4aa7-8e80-37462cc7b865" />
