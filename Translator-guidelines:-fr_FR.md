@@ -2,25 +2,37 @@ _This page contains translator guidelines that are specific for the French trans
 
 ## Termes courants
 
-| Anglais        | Français           |
-|----------------|--------------------|
-| Car            | Voiture            |
-| Chain lift     | Remontée à chaîne  |
-| Circuit        | Circuit            |
-| Guest          | Visiteur           |
-| Landscape      | Paysage            |
-| Map            | Carte              |
-| Path           | Allée              |
-| Platform       | Quai               |
-| Queue line     | File d’attente     |
-| Ride           | Attraction         |
-| Roller Coaster | Montagne russe     |
-| Scenery        | Décor              |
-| Station        | Station            |
-| Tile           | Case               |
-| Toggle         | Activer/désactiver |
-| Track          | Voie               |
-| Train          | Train              |
+| Anglais        | Français            |
+|----------------|---------------------|
+| Asset          | Ressource           |
+| Asset pack     | Pack de ressources  |
+| Block brakes   | Freins de bloc      |
+| Car            | Voiture             |
+| Chain lift     | Remontée à chaîne   |
+| Circuit        | Circuit             |
+| Colour scheme  | Palette de couleurs |
+| Excitement     | Engouement          |
+| Guest          | Visiteur            |
+| Intensity      | Intensité           |
+| Landscape      | Paysage             |
+| Map            | Carte               |
+| Nausea         | Nausée              |
+| Object         | Objet               |
+| Path           | Allée               |
+| Platform       | Quai                |
+| Queue line     | File d’attente      |
+| Railing        | Rambarde            |
+| Reset          | Réinitialiser       |
+| Ride           | Attraction          |
+| Roller Coaster | Montagne russe      |
+| Scenery        | Décor               |
+| Staff          | Employé             |
+| Station        | Station             |
+| Tile           | Case                |
+| Toggle         | Activer/désactiver  |
+| Track          | Voie                |
+| Train          | Train               |
+| Vehicle        | Véhicule            |
 
 ## Ponctuation
 
