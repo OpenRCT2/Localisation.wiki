@@ -104,3 +104,8 @@ In web GitHub, this is done by simply navigating to fork, where can be observed 
 <img width="683" height="295" alt="Snímek obrazovky z 2025-08-20 18-02-41" src="https://github.com/user-attachments/assets/0cee1107-1604-491e-8e32-b30ee75c210f" />
 </p>
 
+_________________
+
+Footnotes: Inkscape scalable vector graphics files for graphs are attached into this page: 
+[commiting-basics.tar.gz](https://github.com/user-attachments/files/21901758/commiting-basics.tar.gz)
+`md5sum 5ee164c9e4611b096d1b17ddbb7f163c`
