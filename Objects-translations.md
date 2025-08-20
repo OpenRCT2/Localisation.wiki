@@ -11,7 +11,7 @@ Every translatable object in .json object language file is denoted by it's name.
 
 <img width="322" height="170" alt="Snímek obrazovky z 2025-08-19 16-46-24" src="https://github.com/user-attachments/assets/c616f411-9b41-44fe-b499-e84b8760c5ee" />
 
-This opens objects selection, where all currently available objects can be browsed. Note that for purposes of translation, it is wise to displaying custom object in upper right corner.
+This opens objects selection, where all currently available objects can be browsed. Note that for purposes of translation, it is wise to disable displaying custom object in upper right corner.
 
 <img width="773" height="418" alt="Snímek obrazovky z 2025-08-19 16-51-56" src="https://github.com/user-attachments/assets/6e3e9592-b161-4022-90af-bd02da959a13" />
 
