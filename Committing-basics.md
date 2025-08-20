@@ -43,6 +43,7 @@ When the branch is created, translator can simply navigate to a localisation fil
 <p align="center">
 <img width="887" height="210" alt="zmenšit2" src="https://github.com/user-attachments/assets/d369b6f7-dce8-4fbe-88a4-7428b6fd4b44" />
 </p>
+
 ## Committing
 
 Saving changes in context of concurrent version systems is called _**committing**_. It is wise to enter commit title in style used in Localisation repository - using combined language code and description, e.g. `de-DE: Apply #1234` or `cs-CZ: Fix a typo`, as this will later be used for Pull Request title, in usual case when there is only one commit per Pull Request.
@@ -66,6 +67,8 @@ To start creating a Pull request, translator navigates to main page of it's fork
 
 ## Review and merge
 
+### Waiting
+
 Once the PR is created, translator needs to patiently wait for one of regular members of OpenRCT2 project to review and merge the PR. This process can take from less than one minute to a few days. Since this is open source project, the maintainers are doing all the work in their spare time, while working full time jobs and providing their families, hence there is no-one waiting 27/7 to accept PRs.
 
 A list of Pull request waiting to be merged can be viewed under [Pull requests tab on OpenRCT2 / Localisation repo](https://github.com/OpenRCT2/Localisation/pulls) page.
@@ -74,9 +77,30 @@ A list of Pull request waiting to be merged can be viewed under [Pull requests t
 <img width="895" height="110" alt="Snímek obrazovky z 2025-08-19 19-44-43" src="https://github.com/user-attachments/assets/8233bd9c-adb9-4c21-a5bc-3ea445101829" />
 </p>
 
+### Review and possible follow-up
+
+A core member of OpenRCT2 will review the Pull Request. This means mostly checking formalities, such as number of added lines and if the PR is named correctly. In rare case a mistake or problem is found, e.g. when applying issue with 10 new lines only 9 are added, the translator will notified (via comment and default also via email) and given options what can be done about the problem - there is no need to worry, everyone makes a mistakes. If changes are required, it is of course possible for translator to simply update the branch in the question - there is no need to close the PR and reopen it once again.
+
+
+### Merge
+
 In case of **extreme luck** and providing PR is well formed and needs no changes, and given there is maintainer currently logged on and working on reviewing an merging, the PR can be merged in order of minutes, which earns the translator a badge on his/hers GitHub profile.
 
 <p align="center">
 <img width="357" height="181" alt="Snímek obrazovky z 2025-08-19 19-42-16" src="https://github.com/user-attachments/assets/0fc1c992-7375-46cb-bbf2-46cfe1387fc4" />
+</p>
+
+## Keeping user's master up-to-date
+
+As things get rolling, translator is making branches and submitting PRs, it is necessary to keep one's `master` branch up-to-date with upstream `master` (the `master` from **OpenRCT2/Localisation**). This is done to incorporate changes that were pulled into upstream via previously submitted PRs
+
+<p align="center">
+<img width="675" height="692" alt="g537_3" src="https://github.com/user-attachments/assets/d54b4bcd-d7bf-4cda-b419-9181a50d0ce3" />
+</p>
+
+In web GitHub, this is done by simply navigating to fork, where can be observed "**This branch is _n_ commits behind**", selecting "**Sync fork**" and "**Update branch**"
+
+<p align="center">
+<img width="683" height="295" alt="Snímek obrazovky z 2025-08-20 18-02-41" src="https://github.com/user-attachments/assets/0cee1107-1604-491e-8e32-b30ee75c210f" />
 </p>
 
