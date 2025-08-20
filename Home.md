@@ -24,6 +24,9 @@ Reading about format of `.txt` language files and `{ }` formaters
 **[[Objects translations]]<br/>**
 Phrases for all kind of walls, paths and ride vehicles descriptions are translated here
 
+**[[Localisation commit messages]]<br/>**
+How-to nicely name a commit and PR
+
 ### Something extra
 
 **[[What goes where]]<br/>**
