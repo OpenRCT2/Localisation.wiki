@@ -3,7 +3,7 @@ _This article focuses on Commits and Pull requests in OpenRCT2 / Localisation re
 ## Style of messages
 
 ### Localisation code first
-Commit message and PR title as well should be always start with language code discussed above, followed by a colon and a space.
+Commit message and PR title as well should be always start with localisation code (discussed below in way too deep detail), followed by a colon and a space.
 
 ### After localisation code
 After those, message comes, starting with verb in **present tense** - most often it is "Apply" as in "Apply #1234" - number is the number of the Issue with strings. Otherwise it can be whatever, most common used are "Fix _something_" or "Improve _something_" 
