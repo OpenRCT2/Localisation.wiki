@@ -1,8 +1,9 @@
 
 
 ## Welcome to the Localisation wiki!
-<img align="right" width="310" height="553" alt="openrct2_lang_selection" src="https://github.com/user-attachments/assets/40864ed6-6573-4692-9016-61101ad8773e" />
+
 Localisation wiki offers a range of topics aimed at translating OpenRCT2:
+<img align="right" width="340" height="583" alt="openrct2-l10n-wiki-home" src="https://github.com/user-attachments/assets/b5d0ae78-7797-49d2-adf8-c5c82758d971" />
 
 ### Welcoming topics
 
