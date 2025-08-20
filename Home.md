@@ -15,7 +15,7 @@ Welcome level info on how-to submit translations using only a web browser
 **[[Overview of OpenRCT2 repositories on GitHub]]<br/>**
 From translator's point of view
 
-### Basic informations
+### Basic information
 
 **[[Language files]]<br/>**
 Reading about format of `.txt` language files and `{ }` formaters 
