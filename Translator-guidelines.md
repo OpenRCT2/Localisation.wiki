@@ -7,6 +7,7 @@ This page contains translator guidelines that apply to every language. If you wa
 * [it-IT](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-it_IT)
 * [ko-KR](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-ko_KR)
 * [nl-NL](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-nl_NL)
+* [ru-RU](https://github.com/OpenRCT2/Localisation/wiki/Translator-guidelines:-ru_RU)
 
 
 ## General guidelines
