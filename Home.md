@@ -2,7 +2,7 @@
 
 ## Welcome to the Localisation wiki!
 
-Localisation wiki offers a range of topics aimed at translating OpenRCT2:
+The Localisation wiki offers a range of topics aimed at translating OpenRCT2:
 <img align="right" width="340" height="583" alt="openrct2-l10n-wiki-home" src="https://github.com/user-attachments/assets/b5d0ae78-7797-49d2-adf8-c5c82758d971" />
 
 ### Welcoming topics
@@ -14,15 +14,15 @@ Rules to go by
 Welcome level info on how-to submit translations using only a web browser
 
 **[[Overview of OpenRCT2 repositories on GitHub]]<br/>**
-From translator's point of view
+From a translator's point of view
 
 ### Basic information
 
 **[[Language files]]<br/>**
-Reading about format of `.txt` language files and `{ }` formaters 
+Reading about format of `.txt` language files and `{ }` formatters
 
 **[[Objects translations]]<br/>**
-Phrases for all kind of walls, paths and ride vehicles descriptions are translated here
+Phrases for all kinds of walls, paths and ride vehicle descriptions are translated here
 
 **[[Localisation commit messages]]<br/>**
 How-to nicely name a commit and PR
@@ -47,4 +47,4 @@ History of supported languages in the original games and development of support 
 
 **Tip of the year:**
 
-You can filter open [**Issues**](https://github.com/OpenRCT2/Localisation/issues) for a language by typing [`is:issue state:open NOT "- [x] uk-UA"`](https://github.com/OpenRCT2/Localisation/issues?q=is%3Aissue%20state%3Aopen%20NOT%20%22-%20%5Bx%5D%20uk-UA%22) into Issues search bar. Substitute language in example with code for your language.
+You can filter open [**Issues**](https://github.com/OpenRCT2/Localisation/issues) for a language by typing [`is:issue state:open NOT "- [x] uk-UA"`](https://github.com/OpenRCT2/Localisation/issues?q=is%3Aissue%20state%3Aopen%20NOT%20%22-%20%5Bx%5D%20uk-UA%22) into the Issues search bar. Substitute the language in the example with code for your language.
