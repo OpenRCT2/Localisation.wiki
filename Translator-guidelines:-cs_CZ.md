@@ -49,6 +49,10 @@ Dbáme na jednotnost překladu, především u termínů jako např. „ride“ 
 
 „guest“ = návštěvník (NE: host)
 
+### Vlastní jména
+
+Vlastní jména scénářů a parků se nepřekládají. Viz [PR #3260](https://github.com/OpenRCT2/Localisation/pull/3260). A to především z důvodu nepletení uživatelů, vzhledem k tomu, že názvy se nikdy nepřekládaly a většina dostupných materiálů je v anglickém jazyce.
+
 ### Brief summary in English (as promised)
 Language used has to comply with written rules of czech language, as issued by Institution for Czech language
 
@@ -59,3 +63,5 @@ The game addresses the player in honorific plural. (Note: In some applications a
 Czech quotation marks are `„“`
 
 Translator(s) have to keep translating words in consistent manner
+
+The given names of Scenarios and Parks are kept in English for consistency with heritage and international materials.
